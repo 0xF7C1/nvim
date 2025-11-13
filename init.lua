@@ -1,6 +1,5 @@
 require("cp.nu")
 require("cp.fcitx")
-require("cp.format")
 require("config.lazy")
 require("config.opt")
 require("config.keymap")
