@@ -1,0 +1,37 @@
+return {
+    "nvim-treesitter/nvim-treesitter",
+    timeout = 10000,
+    priority = 1000,
+    opts = {
+        ensure_installed = {
+            "bash",
+            "c",
+            "cpp",
+            "css",
+            "go",
+            "html",
+            "java",
+            "javascript",
+            "json",
+            "lua",
+            "markdown",
+            "python",
+            "rust",
+            "tsx",
+            "typescript",
+            "vim",
+            "yaml",
+        },
+        highlight = { enable = true },
+        incremental_selection = {
+            enable = true,
+            keymaps = {
+                init_selection = "<C-space>",
+                node_incremental = "<C-space>",
+                scope_incremental = "<C-s>",
+                node_decremental = "<C-bs>",
+            },
+        },
+        indent = { enable = true },
+    },
+}
